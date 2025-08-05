@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -17,6 +17,21 @@
 		0B62818F235DF01000E35CAF /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B62818E235DF01000E35CAF /* LoginViewController.swift */; };
 		0B628191235DF01B00E35CAF /* ChatViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B628190235DF01B00E35CAF /* ChatViewController.swift */; };
 		0B62819E235F0F4D00E35CAF /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 0B62819D235F0F4D00E35CAF /* README.md */; };
+		87E32A292E4109BC00C03428 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87E32A282E4109BC00C03428 /* GoogleService-Info.plist */; };
+		87E32A2C2E410AFC00C03428 /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A2B2E410AFC00C03428 /* FirebaseAI */; };
+		87E32A2E2E410AFC00C03428 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A2D2E410AFC00C03428 /* FirebaseAnalytics */; };
+		87E32A302E410AFC00C03428 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A2F2E410AFC00C03428 /* FirebaseAnalyticsCore */; };
+		87E32A322E410AFC00C03428 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A312E410AFC00C03428 /* FirebaseAnalyticsIdentitySupport */; };
+		87E32A342E410AFC00C03428 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A332E410AFC00C03428 /* FirebaseAppCheck */; };
+		87E32A362E410F0B00C03428 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A352E410F0B00C03428 /* FirebaseAuth */; };
+		87E32A382E410F0B00C03428 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A372E410F0B00C03428 /* FirebaseCore */; };
+		87E32A3A2E410F0B00C03428 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A392E410F0B00C03428 /* FirebaseDatabase */; };
+		87E32A3C2E410F0B00C03428 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A3B2E410F0B00C03428 /* FirebaseStorage */; };
+		87E32A432E428FB900C03428 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E32A422E428FB900C03428 /* Constants.swift */; };
+		87E32A452E42910F00C03428 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E32A442E42910F00C03428 /* Message.swift */; };
+		87E32A492E42975B00C03428 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A482E42975B00C03428 /* FirebaseFirestore */; };
+		87E32A4B2E4297C100C03428 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A4A2E4297C100C03428 /* FirebaseDatabase */; };
+		87E32A4D2E4297C100C03428 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 87E32A4C2E4297C100C03428 /* FirebaseFirestore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -32,13 +47,32 @@
 		0B62818E235DF01000E35CAF /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
 		0B628190235DF01B00E35CAF /* ChatViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewController.swift; sourceTree = "<group>"; };
 		0B62819D235F0F4D00E35CAF /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		87E32A282E4109BC00C03428 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		87E32A422E428FB900C03428 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		87E32A442E42910F00C03428 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Message.swift; path = "Flash Chat iOS13/Message.swift"; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		87E32A3D2E428C6500C03428 /* MessageCell */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = MessageCell; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		0B628170235DEE8100E35CAF /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				87E32A322E410AFC00C03428 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				87E32A362E410F0B00C03428 /* FirebaseAuth in Frameworks */,
+				87E32A3C2E410F0B00C03428 /* FirebaseStorage in Frameworks */,
+				87E32A492E42975B00C03428 /* FirebaseFirestore in Frameworks */,
+				87E32A2E2E410AFC00C03428 /* FirebaseAnalytics in Frameworks */,
+				87E32A4D2E4297C100C03428 /* FirebaseFirestore in Frameworks */,
+				87E32A302E410AFC00C03428 /* FirebaseAnalyticsCore in Frameworks */,
+				87E32A382E410F0B00C03428 /* FirebaseCore in Frameworks */,
+				87E32A342E410AFC00C03428 /* FirebaseAppCheck in Frameworks */,
+				87E32A4B2E4297C100C03428 /* FirebaseDatabase in Frameworks */,
+				87E32A3A2E410F0B00C03428 /* FirebaseDatabase in Frameworks */,
+				87E32A2C2E410AFC00C03428 /* FirebaseAI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -73,6 +107,8 @@
 				0B62817F235DEE8400E35CAF /* Assets.xcassets */,
 				0B628181235DEE8400E35CAF /* LaunchScreen.storyboard */,
 				0B628184235DEE8400E35CAF /* Info.plist */,
+				87E32A282E4109BC00C03428 /* GoogleService-Info.plist */,
+				87E32A422E428FB900C03428 /* Constants.swift */,
 			);
 			path = "Flash Chat iOS13";
 			sourceTree = "<group>";
@@ -91,6 +127,7 @@
 		0B628193235DF03400E35CAF /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				87E32A3D2E428C6500C03428 /* MessageCell */,
 				0B62817C235DEE8100E35CAF /* Main.storyboard */,
 			);
 			path = Views;
@@ -99,6 +136,7 @@
 		0B628194235DF03A00E35CAF /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				87E32A442E42910F00C03428 /* Message.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -117,6 +155,9 @@
 			buildRules = (
 			);
 			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				87E32A3D2E428C6500C03428 /* MessageCell */,
 			);
 			name = "Flash Chat iOS13";
 			productName = "Flash Chat iOS13";
@@ -147,6 +188,9 @@
 				Base,
 			);
 			mainGroup = 0B62816A235DEE8100E35CAF;
+			packageReferences = (
+				87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			productRefGroup = 0B628174235DEE8100E35CAF /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -163,6 +207,7 @@
 			files = (
 				0B628183235DEE8400E35CAF /* LaunchScreen.storyboard in Resources */,
 				0B628180235DEE8400E35CAF /* Assets.xcassets in Resources */,
+				87E32A292E4109BC00C03428 /* GoogleService-Info.plist in Resources */,
 				0B62819E235F0F4D00E35CAF /* README.md in Resources */,
 				0B62817E235DEE8100E35CAF /* Main.storyboard in Resources */,
 			);
@@ -178,9 +223,11 @@
 				0B62818B235DF00000E35CAF /* WelcomeViewController.swift in Sources */,
 				0B628177235DEE8100E35CAF /* AppDelegate.swift in Sources */,
 				0B628179235DEE8100E35CAF /* SceneDelegate.swift in Sources */,
+				87E32A452E42910F00C03428 /* Message.swift in Sources */,
 				0B62818F235DF01000E35CAF /* LoginViewController.swift in Sources */,
 				0B628191235DF01B00E35CAF /* ChatViewController.swift in Sources */,
 				0B62818D235DF00B00E35CAF /* RegisterViewController.swift in Sources */,
+				87E32A432E428FB900C03428 /* Constants.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -327,6 +374,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 3ECFYJZ64T;
 				INFOPLIST_FILE = "Flash Chat iOS13/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -345,6 +393,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 3ECFYJZ64T;
 				INFOPLIST_FILE = "Flash Chat iOS13/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -378,6 +427,80 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		87E32A2B2E410AFC00C03428 /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		87E32A2D2E410AFC00C03428 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		87E32A2F2E410AFC00C03428 /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		87E32A312E410AFC00C03428 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		87E32A332E410AFC00C03428 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		87E32A352E410F0B00C03428 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		87E32A372E410F0B00C03428 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		87E32A392E410F0B00C03428 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		87E32A3B2E410F0B00C03428 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		87E32A482E42975B00C03428 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		87E32A4A2E4297C100C03428 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		87E32A4C2E4297C100C03428 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87E32A2A2E410A5F00C03428 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0B62816B235DEE8100E35CAF /* Project object */;
 }
